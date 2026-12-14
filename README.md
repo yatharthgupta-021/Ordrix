@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PULSEBITE OPS — `FOOD_DELIVERY_DB` Full-Stack DBMS Operations Platform
 
 A production-grade full-stack **Food Delivery & Live Order Tracking Database Management System (`FOOD_DELIVERY_DB`)** built with **React (Vite + Tailwind CSS)**, **Node.js (Express + `mysql2/promise`)**, and **MySQL 8.0**.
@@ -65,3 +66,6 @@ A production-grade full-stack **Food Delivery & Live Order Tracking Database Man
 5. **Module 5 — Entity CRUD (`/entities`)**: Paginated management across Customers (+inline `CUSTOMER_PHONE`), Addresses, Restaurants (+inline `RESTAURANT_CUISINE`), Menu Items, and Delivery Partners, including FK-protected deletes (`1451`).
 6. **Module 6 — Support & Ratings (`/support`)**: Progress complaints to `RESOLVED` (`resolved_at = NOW()`) and submit feedback to trigger live `RESTAURANT.rating` recalculation (`trg_feedback_after_insert`).
 7. **Module 7 — DBMS Viva Mode (`/workbench`)**: Run `Q1–Q10` with `EXPLAIN` plans & CSV export, execute the 4 live MySQL constraint tests (`1062`, `1451`, `3819`), and switch between `Compact`, `Standard`, and `Scale` datasets on demand.
+=======
+# Ordrix
+>>>>>>> a5b4fe8ff46f73b3708958b1fa99f74333b64b1f
