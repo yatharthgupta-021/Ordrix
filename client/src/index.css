@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #F5F5F2;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #FAFAF8;
+  --text-primary: #202124;
+  --text-secondary: #737373;
+  --border-color: #E8E7E2;
+  --accent-terracotta: #D97745;
+  --accent-sage: #758579;
+}
+
+.dark {
+  --bg-canvas: #161719;
+  --bg-surface: #202124;
+  --bg-subtle: #282A2E;
+  --text-primary: #F1F1EE;
+  --text-secondary: #9AA0A6;
+  --border-color: #32353B;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-size: 13.5px;
+    line-height: 1.5;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.ordrix-div-icon {
+  background: transparent;
+  border: none;
+}
+
+/* Dark mode readability adaptation for OpenStreetMap raster tiles */
+.dark .leaflet-tile-pane {
+  filter: brightness(0.82) contrast(1.06) saturate(0.75);
+}
+
+.erd-dot-grid {
+  background-color: #FAFAF8;
+  background-image: radial-gradient(#D8D7D0 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.dark .erd-dot-grid {
+  background-color: #161719;
+  background-image: radial-gradient(#2D3036 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.graphite-scroll::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+.graphite-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.graphite-scroll::-webkit-scrollbar-thumb {
+  background: #32353B;
+  border-radius: 4px;
+}
+.graphite-scroll::-webkit-scrollbar-thumb:hover {
+  background: #4A4E57;
+}

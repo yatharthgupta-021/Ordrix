@@ -1,0 +1,17 @@
+{
+  "name": "food-delivery-dbms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FOOD_DELIVERY_DB Full-Stack DBMS Operations Platform (Enterprise Scale)",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n API,WEB -c \"#3B5BDB,#E85D04\" \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "db:setup:compact": "node server/src/setupDb.js compact",
+    "db:setup:large": "node server/src/setupDb.js large",
+    "db:setup:scale": "node server/src/setupDb.js scale"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
